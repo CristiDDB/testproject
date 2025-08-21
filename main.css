@@ -1,0 +1,148 @@
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+    margin: 0 auto;
+}
+
+/* Header Styles */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    margin: 3em;
+    max-width: 70vw;
+    margin: 0 auto;
+    padding-top: 10vh;
+}
+
+.logo-text {
+    text-decoration: none;
+    color: black;
+    font-family: roboto;
+    font-weight: 400;
+    font-size: 2rem;
+}
+
+nav ul li {
+    display: inline-block;
+}
+
+nav ul li a {
+    text-decoration: none;
+    margin-left: 2rem;
+    font-size: 1.5rem;
+    color: black;
+    font-family: roboto;
+    font-weight: 300;
+}
+
+nav ul li a:hover {
+    text-decoration: underline;
+    text-underline-offset: 5.5px;
+}
+
+/*Container Styles*/
+
+.container {
+    max-width: 70vw;
+    margin: 0 auto;
+    margin-top: 10vh;
+}
+
+.h1-info {
+    width: 50vw;
+    font-family: roboto, sans-serif;
+    font-weight: 400;
+    font-size: 2.5rem;
+    margin-top: 20vh;
+}
+
+.images {
+    display: flex;    
+    flex-wrap: wrap;
+    gap: 10px;         
+    justify-content: space-between;
+    box-sizing: border-box;
+    width: 100%;
+    margin-top: 10vh;
+}
+.images img {
+    width: 200px;   
+    height: auto;
+    object-fit: cover;
+    flex: 1 1 0;
+    max-width: 100%;
+}
+
+.recent-project-container {
+    background-color: #fafafa;
+}
+
+.recent-project {
+    width: 70vw;
+    margin: 0 auto;
+    padding-bottom: 10vh;
+}
+
+.recent-project p {
+    font-family: roboto;
+    font-weight: 400;
+    font-size: 2.5rem;
+    width: 50vw;
+    padding-top: 10vh;
+}
+
+.recent-project a {
+    font-family: roboto;
+    font-weight: 300;
+    font-size: 1.5rem;
+    text-decoration: underline;
+    color: black;
+}
+
+
+
+
+/* Responsive Styles */
+@media (max-width: 900px) {
+    .container {
+        max-width: 95vw;
+        margin-top: 5vh;
+    }
+    .h1-info {
+        width: 90vw;
+        font-size: 2rem;
+    }
+    .images img {
+        width: 45vw;
+        max-width: 100%;
+    }
+}
+
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        align-items: center;
+        margin: 1em;
+    }
+    .logo-text {
+        font-size: 1.5rem;
+    }
+    nav ul li a {
+        font-size: 1.2rem;
+        margin-left: 1rem;
+    }
+    .h1-info {
+        font-size: 1.3rem;
+        width: 98vw;
+    }
+    .images {
+        flex-direction: column;
+        gap: 15px;
+        align-items: center;
+    }
+    .images img {
+        width: 90vw;
+        max-width: 100%;
+    }
+}
